@@ -27,33 +27,49 @@ tina.pendown()                          # Put the pen down so we can draw
 ##
 
 tina.pencolor('blue')                   # Set the pen color to blue
-tina.forward(200)                       # Move tina forward by the forward distance
-tina.right(90)                          # Turn tina right a quarter turn
+tina.forward(100)                       # Move tina forward by the forward distance
+tina.right(45)                          # Turn tina right a quarter turn
 
 tina.pencolor('red')                    # Set the pen color to red
-tina.forward(200)                       # Continue the last two steps three more times
-tina.right(90)                          # to draw a square
+tina.forward(100)                       # Continue the last two steps three more times
+tina.right(45)                          # to draw a square
 
 tina.pencolor('green')                  # Set the pen color to green
-tina.forward(200)
-tina.right(90)
+tina.forward(100)
+tina.right(45)
 
 tina.pencolor('purple')                 # Set the pen color to purple
-tina.forward(200)
-tina.right(90)
+tina.forward(100)
+tina.right(45)
+
+tina.pencolor('blue')
+tina.forward(100)
+tina.right(45)
+
+tina.pencolor('red')
+tina.forward(100)
+tina.right(45)
+
+tina.pencolor('green')
+tina.forward(100)
+tina.right(45)
+
+tina.pencolor('purple')
+tina.forward(100)
+tina.right(45)
 
 ##
 ## Draw a Circle
 ##
 
 tina.penup()     
-tina.goto(0, -75)
+tina.goto(-50, -20)
 tina.pendown()     
 
 tina.pendown()
 tina.color('red')                       # Set the color of tina to red
 tina.begin_fill()
-tina.circle(75)
+tina.circle(25)
 tina.end_fill()
 
 ##
@@ -61,11 +77,11 @@ tina.end_fill()
 ##
 
 tina.penup()                            # Lift the pen up so we can move tina without drawing
-tina.goto(-50, -150)
+tina.goto(-50, -200)
 tina.forward(20)                        # Move tina forward by 20
 tina.left(90)                           # Turn tina left by 90 degrees
 tina.forward(20)                        # Move tina forward by 20
-tina.write("Why, hello there!")         # Write the message "Why, hello there!"
+tina.write("")         # Write the message "Why, hello there!"
 tina.backward(20)                       # Move tina backward by 20
 
 turtle.exitonclick()                    # Close the window when we click on it  
