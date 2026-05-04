@@ -10,11 +10,22 @@ import turtle                           # Tell Python we want to work with the t
 turtle.setup(600,600,0,0)               # Set the size of the window
 
 tina = turtle.Turtle()                  # Create a turtle named tina
-
+tina.shape('turtle')
+tina.speed(2)
 # Use tina.forward() and tina.left() to draw a triangle
 # Make each side of the triangle a different color with 
 # tina.pencolor()
 
 ... # Your code here
-
+tina.penup()
+tina.goto(100,100)
+tina.pendown()
+tina.pencolor('blue')
+tina.left(90)
+tina.forward(130)
+tina.left(135)
+tina.forward(130)
+tina.left(135)
+tina.forward(130)
+tina.pendown
 turtle.exitonclick()                    # Close the window when we click on it
